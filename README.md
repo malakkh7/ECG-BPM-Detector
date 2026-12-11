@@ -12,8 +12,7 @@ This project is a beginner-friendly Python implementation that processes ECG sig
 ## Dataset
 
 - Source: [PTB Diagnostic ECG Dataset on Kaggle](https://www.kaggle.com/datasets/shayanfazeli/heartbeat)
-- Sample used: `ptdb_abnormal.csv`
-
+- Sample used: `ptdb_abnormal.csv` the dataset in not including it due to its file size. 
 ##  How to Run
 
 1. Clone the repository:
